@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Blue Wave</title>
+</head>
+<body>
+    <div class="theList">
+        <i class="fa-solid fa-bars list" id="exit"></i>
+            <ul>
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#menu">menu</a></li>
+                <li><a href="#gallery">gallery</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </div>
+    <header>
+        <div class="reserve res2">
+            <button>reserve table</button>
+        </div>
+        <div class="logo">
+            <div class="names">
+                <h3 class="name1">blue Wave</h3>
+                <h3 class="name2">Restaurant</h3>
+            </div>
+            
+            
+        </div>
+        
+        <i class="fa-solid fa-bars list" id="list"></i>
+
+        <nav>
+            <ul>
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#menu">menu</a></li>
+                <li><a href="#gallery">gallery</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </nav>
+        <div class="reserve res1">
+            <button>reserve table</button>
+        </div>
+    </header>
+    <div class="contianer">
+        <div class="title">
+            <h1>blue Wave</h1>
+        </div>
+        <section id="home">
+            <div class="hero">
+                <h2><span>Experience </span>Fine Dining by the Sea</h2>
+                <button>Explore Menu</button>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="text">
+                <h2>Our Story</h2>
+                <p>Founded in 2010, BlueWave Restaurant brings together the elegance of fine dining and the freshness of the sea.
+                Our chefs craft exquisite dishes using the finest ingredients, offering a unique culinary experience.</p>
+            </div>
+        </section>
+
+        <section id="menu">
+            <div class="menuText">
+                <h1 class="titles">the menu</h1>
+                <p>BlueWave Restaurant offers the most delicious dishes inspired by the ocean, crafted with fresh ingredients and a touch of culinary art.</p>
+            </div>
+
+            <div class="carts">
+                <div class="swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <h2>cintaci</h2>
+                            <div class="cart1 cart">
+                                <img src="imgs/الوجبة الاولى.jpg" alt="">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, veniam.</p>
+                                <div>
+                                    <p>50 $</p>
+                                    <p class="caunt">45 $</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <h2>pizza</h2>
+                            <div class="cart2 cart">
+                                <img src="imgs/الوجبة الثانية.jpg" alt="">
+                                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quam, magni.</p>
+                                <div>
+                                    <p>40 $</p>
+                                    <p class="caunt">35 $</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <h2>sandwich</h2>
+                            <div class="cart3 cart">
+                                <img src="imgs/الوجبة الثلاثة.jpg" alt="">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ducimus, esse!</p>
+                                <div>
+                                    <p>15 $</p>
+                                    <p class="caunt">12$</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h1 class="titles">gallery</h1>
+            <div class="imgs">
+                <img src="imgs/الوجبة الثلاثة.jpg" alt="">
+                <img src="imgs/الوجبة الثانية.jpg" alt="">
+                <img src="imgs/الوجبة الاولى.jpg" alt="">
+                <img src="imgs/hottel.jpg" alt="">
+                <img src="imgs/tabls.jpg" alt="">
+                <img src="imgs/الوجبة الثانية.jpg" alt="">
+            </div>
+        </section>
+
+        <section id="contact">
+            <h1 class="titles">contact</h1>
+            <div class="links">
+                <a href="mailto: nor.him.12@gmail.com" >nor.him.12@gmail.com</a>
+                <a href="tel:+20 1080250869">+20 1080250869</a>
+            </div>
+            <div class="icons">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-square-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </section>
+        
+    </div>
+    
+    <footer>
+        <div class="foot">
+            <h1>© 2025 BlueWave Restaurant</h1>
+            <h1>Designed by <br>Mohamed Nour</h1>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script>
+        
+        const swiper = new Swiper('.swiper', {
+            effect: 'coverflow',
+            cardsEffect: {
+                
+            },
+            loop: true,
+  
+            autoplay: {
+                delay: 4000,
+               pauseOnMouseEnter: true,
+            },
+
+            pagination: {
+                el: '.swiper-pagination',
+            },
+
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            scrollbar: {
+                el: '.swiper-scrollbar',
+            },
+});
+
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
